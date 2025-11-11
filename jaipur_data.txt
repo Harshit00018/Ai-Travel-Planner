@@ -1,0 +1,276 @@
+{
+  "cities": [
+    {
+      "city_name": "Jaipur",
+      "trip_parameters": {
+        "duration_days_range": "1 to 7+",
+        "cost_tiers": ["B", "C", "P", "R"],
+        "tier_map": {"B": "Backpacker", "C": "Comfort", "P": "Premium", "R": "Regal"}
+      },
+      "daily_cost_guidelines_inr": {
+        "B": {"Hotel_Per_Night": "800-1500", "Transport_Per_Day": "200-400", "Food_Per_Day": "400-700"},
+        "C": {"Hotel_Per_Night": "2000-4000", "Transport_Per_Day": "800-1500", "Food_Per_Day": "1000-2000"},
+        "P": {"Hotel_Per_Night": "4500-8000", "Transport_Per_Day": "2000-3000", "Food_Per_Day": "2500-4000"},
+        "R": {"Hotel_Per_Night": "8000+", "Transport_Per_Day": "3500+", "Food_Per_Day": "4500+"}
+      },
+      "jaipur_food": [
+        {"food_id": "F001", "name": "Lassiwala (MI Road - Original)", "category": "Street Food Stall", "cuisine_type": "Beverage", "price_for_two_inr": 100, "price_tier": "B", "rating": 4.4, "latitude": 26.9180, "longitude": 75.7950},
+        {"food_id": "F002", "name": "Nand Chaat Bhandar", "category": "Street Food Stall", "cuisine_type": "Chaat", "price_for_two_inr": 150, "price_tier": "B", "rating": 4.0, "latitude": 26.9140, "longitude": 75.8130},
+        {"food_id": "F003", "name": "Sahu Ki Chai", "category": "Tea Stall", "cuisine_type": "Beverage", "price_for_two_inr": 40, "price_tier": "B", "rating": 4.2, "latitude": 26.9220, "longitude": 75.8000},
+        {"food_id": "F004", "name": "Pandit Pav Bhaji Center", "category": "Street Food Stall", "cuisine_type": "Snacks", "price_for_two_inr": 200, "price_tier": "B", "rating": 3.9, "latitude": 26.9170, "longitude": 75.8080},
+        {"food_id": "F005", "name": "Govind Ki Chai", "category": "Tea Stall", "cuisine_type": "Beverage", "price_for_two_inr": 80, "price_tier": "B", "rating": 4.1, "latitude": 26.9250, "longitude": 75.8200},
+        {"food_id": "F006", "name": "Rawat Mishthan Bhandar", "category": "Restaurant", "cuisine_type": "Rajasthani/Snacks", "price_for_two_inr": 800, "price_tier": "C", "rating": 4.3, "latitude": 26.9080, "longitude": 75.8200},
+        {"food_id": "F007", "name": "Kanha", "category": "Family Restaurant", "cuisine_type": "North Indian", "price_for_two_inr": 600, "price_tier": "C", "rating": 4.5, "latitude": 26.9160, "longitude": 75.8030},
+        {"food_id": "F008", "name": "Tapri Central", "category": "Cafe", "cuisine_type": "Cafe/Snacks", "price_for_two_inr": 1100, "price_tier": "C", "rating": 4.5, "latitude": 26.9000, "longitude": 75.8050},
+        {"food_id": "F009", "name": "Handi Restaurant", "category": "Restaurant", "cuisine_type": "Mughlai", "price_for_two_inr": 1500, "price_tier": "C", "rating": 4.2, "latitude": 26.9180, "longitude": 75.7890},
+        {"food_id": "F010", "name": "Peacock Rooftop", "category": "Rooftop Restaurant", "cuisine_type": "Multi-Cuisine", "price_for_two_inr": 2200, "price_tier": "P", "rating": 4.4, "latitude": 26.9280, "longitude": 75.8200},
+        {"food_id": "F011", "name": "Bar Palladio", "category": "Fine Dining/Bar", "cuisine_type": "Italian/Continental", "price_for_two_inr": 3800, "price_tier": "P", "rating": 4.6, "latitude": 26.9050, "longitude": 75.8000},
+        {"food_id": "F012", "name": "Sethi Bar Be Que", "category": "Restaurant", "cuisine_type": "Grill", "price_for_two_inr": 1200, "price_tier": "C", "rating": 4.3, "latitude": 26.9190, "longitude": 75.7900},
+        {"food_id": "F013", "name": "Suvarna Mahal (Rambagh Palace)", "category": "Fine Dining", "cuisine_type": "Rajasthani", "price_for_two_inr": 6000, "price_tier": "R", "rating": 4.8, "latitude": 26.9050, "longitude": 75.7850},
+        {"food_id": "F014", "name": "Steam (The Oberoi Rajvilas)", "category": "Fine Dining", "cuisine_type": "Modern Indian", "price_for_two_inr": 5500, "price_tier": "R", "rating": 4.8, "latitude": 26.9500, "longitude": 75.8600},
+        {"food_id": "F015", "name": "Chokhi Dhani Ethnic", "category": "Experience Dining", "cuisine_type": "Thali", "price_for_two_inr": 2500, "price_tier": "P", "rating": 4.5, "latitude": 26.7700, "longitude": 75.7500}
+      ],
+      "jaipur_hotels": [
+        {"hotel_id": "H101", "name": "Zostel Jaipur", "star_rating": 2.5, "base_rate_inr": 800.00, "price_tier": "B", "amenities": "Dorm/Social", "rating": 4.1, "latitude": 26.9350, "longitude": 75.8050},
+        {"hotel_id": "H102", "name": "Hotel Neelam Inn", "star_rating": 2.0, "base_rate_inr": 1150.00, "price_tier": "B", "amenities": "Basic AC", "rating": 4.0, "latitude": 26.9160, "longitude": 75.7910},
+        {"hotel_id": "H103", "name": "The Pink Nest Hostel", "star_rating": 2.0, "base_rate_inr": 1300.00, "price_tier": "B", "amenities": "Rooftop Cafe", "rating": 4.4, "latitude": 26.9170, "longitude": 75.8150},
+        {"hotel_id": "H104", "name": "Hotel Metro Inn", "star_rating": 3.0, "base_rate_inr": 2500.00, "price_tier": "C", "amenities": "Near Station", "rating": 4.1, "latitude": 26.9100, "longitude": 75.7900},
+        {"hotel_id": "H105", "name": "Hotel Pearl Palace", "star_rating": 3.5, "base_rate_inr": 3800.00, "price_tier": "C", "amenities": "In-house Store", "rating": 4.6, "latitude": 26.9140, "longitude": 75.8180},
+        {"hotel_id": "H106", "name": "Ginger Jaipur", "star_rating": 3.0, "base_rate_inr": 3000.00, "price_tier": "C", "amenities": "Modern, Central", "rating": 4.0, "latitude": 26.9200, "longitude": 75.8100},
+        {"hotel_id": "H107", "name": "Hotel Sugan Niwas Palace", "star_rating": 3.5, "base_rate_inr": 2800.00, "price_tier": "C", "amenities": "Pool, Restaurant", "rating": 3.9, "latitude": 26.9100, "longitude": 75.7850},
+        {"hotel_id": "H108", "name": "Umaid Mahal - Heritage Style", "star_rating": 4.0, "base_rate_inr": 5500.00, "price_tier": "P", "amenities": "Pool, Rooftop", "rating": 4.5, "latitude": 26.9190, "longitude": 75.7950},
+        {"hotel_id": "H109", "name": "WelcomHeritage Traditional Haveli", "star_rating": 4.0, "base_rate_inr": 7500.00, "price_tier": "P", "amenities": "Rooftop Pool, Spa", "rating": 4.6, "latitude": 26.9200, "longitude": 75.8100},
+        {"hotel_id": "H110", "name": "Holiday Inn City Centre", "star_rating": 4.0, "base_rate_inr": 7000.00, "price_tier": "P", "amenities": "Pool, Gym, Parking", "rating": 4.3, "latitude": 26.9050, "longitude": 75.8020},
+        {"hotel_id": "H111", "name": "ITC Rajputana", "star_rating": 5.0, "base_rate_inr": 21000.00, "price_tier": "R", "amenities": "Luxury Pool, Spa, Fine Dining", "rating": 4.7, "latitude": 26.9000, "longitude": 75.8000},
+        {"hotel_id": "H112", "name": "Fairmont Jaipur", "star_rating": 5.0, "base_rate_inr": 30000.00, "price_tier": "R", "amenities": "Resort Style, Large Pool", "rating": 4.8, "latitude": 26.9780, "longitude": 75.8300}
+      ],
+      "jaipur_poi": [
+        {"poi_id": "P201", "name": "Hawa Mahal (Exterior View)", "type": "Landmark", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.9230, "longitude": 75.8267},
+        {"poi_id": "P202", "name": "Panna Meena ka Kund (Stepwell)", "type": "Niche Architecture", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.9760, "longitude": 75.8420},
+        {"poi_id": "P203", "name": "Patrika Gate", "type": "Photo Spot/Modern Landmark", "time_hrs": 0.25, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.8520, "longitude": 75.8000},
+        {"poi_id": "P204", "name": "Albert Hall Museum", "type": "Museum", "time_hrs": 2.0, "entry_fee_inr_approx": 100, "fee_tier": "B", "latitude": 26.8830, "longitude": 75.8000},
+        {"poi_id": "P205", "name": "Jantar Mantar", "type": "Observatory/UNESCO", "time_hrs": 1.5, "entry_fee_inr_approx": 150, "fee_tier": "B", "latitude": 26.9255, "longitude": 75.8233},
+        {"poi_id": "P206", "name": "Sisodia Rani Garden", "type": "Garden/Palace", "time_hrs": 1.5, "entry_fee_inr_approx": 50, "fee_tier": "B", "latitude": 26.8300, "longitude": 75.9000},
+        {"poi_id": "P207", "name": "Amer Fort & Sheesh Mahal", "type": "Fort/UNESCO/Full Site", "time_hrs": 4.0, "entry_fee_inr_approx": 500, "fee_tier": "C", "latitude": 26.9750, "longitude": 75.8450},
+        {"poi_id": "P208", "name": "City Palace Complex", "type": "Palace/Museum/Full Site", "time_hrs": 4.0, "entry_fee_inr_approx": 700, "fee_tier": "C", "latitude": 26.9250, "longitude": 75.8270},
+        {"poi_id": "P209", "name": "Nahargarh Fort & Sunset", "type": "Fort/Viewpoint", "time_hrs": 3.0, "entry_fee_inr_approx": 100, "fee_tier": "B", "latitude": 26.9350, "longitude": 75.7650},
+        {"poi_id": "P210", "name": "Jaigarh Fort (Cannon)", "type": "Fort/Historical Site", "time_hrs": 2.5, "entry_fee_inr_approx": 200, "fee_tier": "C", "latitude": 26.9800, "longitude": 75.8400},
+        {"poi_id": "P211", "name": "Jaipur Wax Museum", "type": "Museum/Activity", "time_hrs": 1.5, "entry_fee_inr_approx": 400, "fee_tier": "C", "latitude": 26.9180, "longitude": 75.7780},
+        {"poi_id": "P212", "name": "Anokhi Museum of Hand Printing", "type": "Niche Museum", "time_hrs": 1.5, "entry_fee_inr_approx": 100, "fee_tier": "B", "latitude": 26.9750, "longitude": 75.8480},
+        {"poi_id": "P213", "name": "Galtaji Temple (Monkey Temple)", "type": "Temple/Nature", "time_hrs": 2.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.9300, "longitude": 75.8900},
+        {"poi_id": "P214", "name": "Chokhi Dhani (Evening Activity)", "type": "Cultural Experience", "time_hrs": 4.0, "entry_fee_inr_approx": 1200, "fee_tier": "P", "latitude": 26.7700, "longitude": 75.7500},
+        {"poi_id": "P215", "name": "Samode Palace Day Trip", "type": "Day Trip/Niche Heritage", "time_hrs": 6.0, "entry_fee_inr_approx": 800, "fee_tier": "P", "latitude": 27.2100, "longitude": 75.5500}
+      ],
+      "jaipur_route_matrix": [
+        {"origin_id": "H101", "destination_id": "P207", "travel_mode": "Auto/Cab", "distance_km": 4.0, "time_min": 15, "cost_B": 80, "cost_C": 200, "cost_P": 450, "cost_R": 700},
+        {"origin_id": "P207", "destination_id": "F006", "travel_mode": "Walk", "distance_km": 0.8, "time_min": 10, "cost_B": 0, "cost_C": 0, "cost_P": 0, "cost_R": 0},
+        {"origin_id": "H111", "destination_id": "P208", "travel_mode": "Private Car", "distance_km": 12.0, "time_min": 35, "cost_B": 250, "cost_C": 700, "cost_P": 1600, "cost_R": 2800},
+        {"origin_id": "P208", "destination_id": "H111", "travel_mode": "Private Car", "distance_km": 12.0, "time_min": 35, "cost_B": 250, "cost_C": 700, "cost_P": 1600, "cost_R": 2800},
+        {"origin_id": "P201", "destination_id": "P205", "travel_mode": "Auto/Cab", "distance_km": 1.5, "time_min": 8, "cost_B": 50, "cost_C": 120, "cost_P": 300, "cost_R": 500},
+        {"origin_id": "P204", "destination_id": "P205", "travel_mode": "Walk", "distance_km": 0.3, "time_min": 4, "cost_B": 0, "cost_C": 0, "cost_P": 0, "cost_R": 0}
+      ]
+    },
+    {
+      "city_name": "Delhi",
+      "trip_parameters": {
+        "duration_days_range": "1 to 7+",
+        "cost_tiers": ["B", "C", "P", "R"],
+        "tier_map": {"B": "Backpacker", "C": "Comfort", "P": "Premium", "R": "Regal"}
+      },
+      "daily_cost_guidelines_inr": {
+        "B": {"Hotel_Per_Night": "900-1800", "Transport_Per_Day": "250-500", "Food_Per_Day": "500-800"},
+        "C": {"Hotel_Per_Night": "2500-5000", "Transport_Per_Day": "1000-1800", "Food_Per_Day": "1200-2500"},
+        "P": {"Hotel_Per_Night": "5500-10000", "Transport_Per_Day": "2500-4000", "Food_Per_Day": "3000-5000"},
+        "R": {"Hotel_Per_Night": "10000+", "Transport_Per_Day": "4500+", "Food_Per_Day": "5500+"}
+      },
+      "delhi_food": [
+        {"food_id": "DF001", "name": "Karim's (Jama Masjid)", "category": "Street Food/Historic", "cuisine_type": "Mughlai", "price_for_two_inr": 800, "price_tier": "C", "rating": 4.3, "latitude": 28.6507, "longitude": 77.2334},
+        {"food_id": "DF002", "name": "Paranthe Wali Gali", "category": "Street Food Lane", "cuisine_type": "Parathas", "price_for_two_inr": 300, "price_tier": "B", "rating": 4.2, "latitude": 28.6517, "longitude": 77.2345},
+        {"food_id": "DF003", "name": "Kuremal Mohan Lal Kulfi Wale", "category": "Dessert Shop", "cuisine_type": "Desserts", "price_for_two_inr": 250, "price_tier": "B", "rating": 4.5, "latitude": 28.6580, "longitude": 77.2390},
+        {"food_id": "DF004", "name": "Nizam's Kathi Kabab", "category": "Street Food", "cuisine_type": "Rolls", "price_for_two_inr": 200, "price_tier": "B", "rating": 4.1, "latitude": 28.6450, "longitude": 77.2167},
+        {"food_id": "DF005", "name": "Rajinder Da Dhaba", "category": "Dhaba", "cuisine_type": "North Indian", "price_for_two_inr": 600, "price_tier": "C", "rating": 4.4, "latitude": 28.6308, "longitude": 77.2197},
+        {"food_id": "DF006", "name": "Saravana Bhavan", "category": "Restaurant", "cuisine_type": "South Indian", "price_for_two_inr": 700, "price_tier": "C", "rating": 4.3, "latitude": 28.6328, "longitude": 77.2197},
+        {"food_id": "DF007", "name": "Cafe Lota (National Museum)", "category": "Cafe", "cuisine_type": "Indian Fusion", "price_for_two_inr": 1200, "price_tier": "C", "rating": 4.5, "latitude": 28.6118, "longitude": 77.2192},
+        {"food_id": "DF008", "name": "Indian Accent", "category": "Fine Dining", "cuisine_type": "Modern Indian", "price_for_two_inr": 5500, "price_tier": "R", "rating": 4.8, "latitude": 28.5936, "longitude": 77.2090},
+        {"food_id": "DF009", "name": "Bukhara (ITC Maurya)", "category": "Fine Dining", "cuisine_type": "North Indian", "price_for_two_inr": 6000, "price_tier": "R", "rating": 4.7, "latitude": 28.5687, "longitude": 77.1672},
+        {"food_id": "DF010", "name": "SodaBottleOpenerWala", "category": "Cafe/Restaurant", "cuisine_type": "Parsi", "price_for_two_inr": 1400, "price_tier": "C", "rating": 4.4, "latitude": 28.5244, "longitude": 77.2066},
+        {"food_id": "DF011", "name": "Diggin", "category": "Cafe", "cuisine_type": "Continental", "price_for_two_inr": 1800, "price_tier": "P", "rating": 4.5, "latitude": 28.5562, "longitude": 77.2410},
+        {"food_id": "DF012", "name": "Dum Pukht (ITC Maurya)", "category": "Fine Dining", "cuisine_type": "Awadhi", "price_for_two_inr": 5800, "price_tier": "R", "rating": 4.8, "latitude": 28.5687, "longitude": 77.1672},
+        {"food_id": "DF013", "name": "Moti Mahal", "category": "Restaurant", "cuisine_type": "Mughlai", "price_for_two_inr": 1500, "price_tier": "C", "rating": 4.2, "latitude": 28.6336, "longitude": 77.2180},
+        {"food_id": "DF014", "name": "Kake Da Hotel", "category": "Dhaba", "cuisine_type": "North Indian", "price_for_two_inr": 500, "price_tier": "B", "rating": 4.0, "latitude": 28.6289, "longitude": 77.2177},
+        {"food_id": "DF015", "name": "Farzi Cafe", "category": "Modern Bistro", "cuisine_type": "Indian Fusion", "price_for_two_inr": 2500, "price_tier": "P", "rating": 4.4, "latitude": 28.5535, "longitude": 77.2588}
+      ],
+      "delhi_hotels": [
+        {"hotel_id": "DH101", "name": "Zostel Delhi", "star_rating": 2.5, "base_rate_inr": 900.00, "price_tier": "B", "amenities": "Dorm/Social", "rating": 4.2, "latitude": 28.6450, "longitude": 77.2167},
+        {"hotel_id": "DH102", "name": "Hotel Star Residency", "star_rating": 2.0, "base_rate_inr": 1500.00, "price_tier": "B", "amenities": "Basic AC", "rating": 3.9, "latitude": 28.6430, "longitude": 77.2190},
+        {"hotel_id": "DH103", "name": "Smyle Inn", "star_rating": 2.5, "base_rate_inr": 1700.00, "price_tier": "B", "amenities": "Compact, Central", "rating": 4.1, "latitude": 28.6328, "longitude": 77.2197},
+        {"hotel_id": "DH104", "name": "Hotel Florence Inn", "star_rating": 3.0, "base_rate_inr": 3000.00, "price_tier": "C", "amenities": "Near Metro", "rating": 4.0, "latitude": 28.6433, "longitude": 77.2171},
+        {"hotel_id": "DH105", "name": "The Suryaa New Delhi", "star_rating": 4.0, "base_rate_inr": 4500.00, "price_tier": "C", "amenities": "Pool, Restaurant", "rating": 4.3, "latitude": 28.5245, "longitude": 77.1818},
+        {"hotel_id": "DH106", "name": "Lemon Tree Premier", "star_rating": 4.0, "base_rate_inr": 4800.00, "price_tier": "P", "amenities": "Modern, Central", "rating": 4.4, "latitude": 28.5677, "longitude": 77.2030},
+        {"hotel_id": "DH107", "name": "The Park New Delhi", "star_rating": 5.0, "base_rate_inr": 8500.00, "price_tier": "P", "amenities": "Luxury Boutique", "rating": 4.5, "latitude": 28.6328, "longitude": 77.2197},
+        {"hotel_id": "DH108", "name": "The Oberoi New Delhi", "star_rating": 5.0, "base_rate_inr": 25000.00, "price_tier": "R", "amenities": "Luxury Pool, Spa", "rating": 4.9, "latitude": 28.6139, "longitude": 77.2090},
+        {"hotel_id": "DH109", "name": "The Leela Palace", "star_rating": 5.0, "base_rate_inr": 28000.00, "price_tier": "R", "amenities": "Ultra Luxury", "rating": 4.8, "latitude": 28.5933, "longitude": 77.1679},
+        {"hotel_id": "DH110", "name": "Taj Palace", "star_rating": 5.0, "base_rate_inr": 22000.00, "price_tier": "R", "amenities": "Luxury Heritage", "rating": 4.7, "latitude": 28.5498, "longitude": 77.1893}
+      ],
+      "delhi_poi": [
+        {"poi_id": "DP201", "name": "India Gate", "type": "Monument", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 28.6129, "longitude": 77.2295},
+        {"poi_id": "DP202", "name": "Humayun's Tomb", "type": "UNESCO Heritage", "time_hrs": 2.0, "entry_fee_inr_approx": 250, "fee_tier": "B", "latitude": 28.5933, "longitude": 77.2507},
+        {"poi_id": "DP203", "name": "Qutub Minar", "type": "UNESCO Heritage", "time_hrs": 2.0, "entry_fee_inr_approx": 250, "fee_tier": "B", "latitude": 28.5244, "longitude": 77.1855},
+        {"poi_id": "DP204", "name": "Red Fort", "type": "UNESCO Heritage", "time_hrs": 3.0, "entry_fee_inr_approx": 250, "fee_tier": "B", "latitude": 28.6562, "longitude": 77.2410},
+        {"poi_id": "DP205", "name": "Lotus Temple", "type": "Architecture/Temple", "time_hrs": 1.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 28.5535, "longitude": 77.2588},
+        {"poi_id": "DP206", "name": "Akshardham Temple", "type": "Temple/Experience", "time_hrs": 3.0, "entry_fee_inr_approx": 250, "fee_tier": "C", "latitude": 28.6127, "longitude": 77.2773},
+        {"poi_id": "DP207", "name": "Jama Masjid", "type": "Historic Mosque", "time_hrs": 1.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 28.6507, "longitude": 77.2334},
+        {"poi_id": "DP208", "name": "Chandni Chowk Market Walk", "type": "Market/Experience", "time_hrs": 2.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 28.6506, "longitude": 77.2303},
+        {"poi_id": "DP209", "name": "National Museum", "type": "Museum", "time_hrs": 2.5, "entry_fee_inr_approx": 100, "fee_tier": "B", "latitude": 28.6118, "longitude": 77.2192},
+        {"poi_id": "DP210", "name": "Lodhi Gardens", "type": "Park/Heritage", "time_hrs": 1.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 28.5933, "longitude": 77.2197},
+        {"poi_id": "DP211", "name": "Kingdom of Dreams", "type": "Entertainment", "time_hrs": 4.0, "entry_fee_inr_approx": 1500, "fee_tier": "P", "latitude": 28.4714, "longitude": 77.0420},
+        {"poi_id": "DP212", "name": "Hauz Khas Village", "type": "Art District/Nightlife", "time_hrs": 2.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 28.5494, "longitude": 77.1944},
+        {"poi_id": "DP213", "name": "Rashtrapati Bhavan (Exterior)", "type": "Government Architecture", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 28.6143, "longitude": 77.1995},
+        {"poi_id": "DP214", "name": "Dilli Haat", "type": "Craft Market", "time_hrs": 2.0, "entry_fee_inr_approx": 100, "fee_tier": "B", "latitude": 28.5494, "longitude": 77.1867},
+        {"poi_id": "DP215", "name": "Agra Day Trip (Taj Mahal)", "type": "Day Trip", "time_hrs": 12.0, "entry_fee_inr_approx": 1100, "fee_tier": "P", "latitude": 27.1751, "longitude": 78.0421}
+      ],
+      "delhi_route_matrix": [
+        {"origin_id": "DH101", "destination_id": "DP204", "travel_mode": "Metro/Auto", "distance_km": 2.5, "time_min": 20, "cost_B": 60, "cost_C": 180, "cost_P": 400, "cost_R": 650},
+        {"origin_id": "DP204", "destination_id": "DP207", "travel_mode": "Auto/Cab", "distance_km": 2.0, "time_min": 15, "cost_B": 50, "cost_C": 150, "cost_P": 350, "cost_R": 600},
+        {"origin_id": "DH108", "destination_id": "DP202", "travel_mode": "Private Car", "distance_km": 8.0, "time_min": 25, "cost_B": 200, "cost_C": 600, "cost_P": 1400, "cost_R": 2500},
+        {"origin_id": "DP201", "destination_id": "DP213", "travel_mode": "Walk", "distance_km": 1.2, "time_min": 15, "cost_B": 0, "cost_C": 0, "cost_P": 0, "cost_R": 0},
+        {"origin_id": "DP202", "destination_id": "DP205", "travel_mode": "Cab", "distance_km": 6.5, "time_min": 22, "cost_B": 150, "cost_C": 450, "cost_P": 1000, "cost_R": 1800}
+      ]
+    },
+    {
+      "city_name": "Mumbai",
+      "trip_parameters": {
+        "duration_days_range": "1 to 7+",
+        "cost_tiers": ["B", "C", "P", "R"],
+        "tier_map": {"B": "Backpacker", "C": "Comfort", "P": "Premium", "R": "Regal"}
+      },
+      "daily_cost_guidelines_inr": {
+        "B": {"Hotel_Per_Night": "1000-2000", "Transport_Per_Day": "300-600", "Food_Per_Day": "600-1000"},
+        "C": {"Hotel_Per_Night": "3000-6000", "Transport_Per_Day": "1200-2000", "Food_Per_Day": "1500-3000"},
+        "P": {"Hotel_Per_Night": "7000-12000", "Transport_Per_Day": "3000-5000", "Food_Per_Day": "3500-6000"},
+        "R": {"Hotel_Per_Night": "12000+", "Transport_Per_Day": "5500+", "Food_Per_Day": "6500+"}
+      },
+      "mumbai_food": [
+        {"food_id": "MF001", "name": "Sardar Pav Bhaji", "category": "Street Food", "cuisine_type": "Maharashtrian", "price_for_two_inr": 200, "price_tier": "B", "rating": 4.3, "latitude": 18.9387, "longitude": 72.8353},
+        {"food_id": "MF002", "name": "Bademiya", "category": "Street Food", "cuisine_type": "Kebabs", "price_for_two_inr": 400, "price_tier": "B", "rating": 4.2, "latitude": 18.9220, "longitude": 72.8332},
+        {"food_id": "MF003", "name": "Cafe Mondegar", "category": "Cafe", "cuisine_type": "Continental", "price_for_two_inr": 1200, "price_tier": "C", "rating": 4.4, "latitude": 18.9220, "longitude": 72.8332},
+        {"food_id": "MF004", "name": "Leopold Cafe", "category": "Iconic Cafe", "cuisine_type": "Multi-Cuisine", "price_for_two_inr": 1400, "price_tier": "C", "rating": 4.1, "latitude": 18.9220, "longitude": 72.8310},
+        {"food_id": "MF005", "name": "Britannia & Co.", "category": "Parsi Restaurant", "cuisine_type": "Parsi", "price_for_two_inr": 1000, "price_tier": "C", "rating": 4.5, "latitude": 18.9304, "longitude": 72.8311},
+        {"food_id": "MF006", "name": "Trishna", "category": "Seafood Restaurant", "cuisine_type": "Seafood", "price_for_two_inr": 2000, "price_tier": "P", "rating": 4.6, "latitude": 18.9220, "longitude": 72.8290},
+        {"food_id": "MF007", "name": "Khyber", "category": "Restaurant", "cuisine_type": "North Indian", "price_for_two_inr": 2200, "price_tier": "P", "rating": 4.4, "latitude": 18.9220, "longitude": 72.8315},
+        {"food_id": "MF008", "name": "Wasabi by Morimoto (Taj Mahal Palace)", "category": "Fine Dining", "cuisine_type": "Japanese", "price_for_two_inr": 6500, "price_tier": "R", "rating": 4.8, "latitude": 18.9220, "longitude": 72.8332},
+        {"food_id": "MF009", "name": "The Table", "category": "Fine Dining", "cuisine_type": "Modern European", "price_for_two_inr": 4000, "price_tier": "P", "rating": 4.7, "latitude": 18.9220, "longitude": 72.8290},
+        {"food_id": "MF010", "name": "Mahesh Lunch Home", "category": "Restaurant", "cuisine_type": "Seafood", "price_for_two_inr": 1800, "price_tier": "P", "rating": 4.3, "latitude": 18.9485, "longitude": 72.8268},
+        {"food_id": "MF011", "name": "Bastian", "category": "Fine Dining", "cuisine_type": "Seafood", "price_for_two_inr": 4500, "price_tier": "R", "rating": 4.6, "latitude": 19.0596, "longitude": 72.8295},
+        {"food_id": "MF012", "name": "Gajalee", "category": "Restaurant", "cuisine_type": "Coastal", "price_for_two_inr": 1600, "price_tier": "C", "rating": 4.4, "latitude": 19.1076, "longitude": 72.8263},
+        {"food_id": "MF013", "name": "Swati Snacks", "category": "Snack House", "cuisine_type": "Gujarati", "price_for_two_inr": 700, "price_tier": "C", "rating": 4.5, "latitude": 19.0176, "longitude": 72.8431},
+        {"food_id": "MF014", "name": "Theobroma", "category": "Bakery", "cuisine_type": "Desserts", "price_for_two_inr": 600, "price_tier": "C", "rating": 4.6, "latitude": 18.9220, "longitude": 72.8332},
+        {"food_id": "MF015", "name": "Masala Library", "category": "Fine Dining", "cuisine_type": "Molecular Gastronomy", "price_for_two_inr": 5500, "price_tier": "R", "rating": 4.7, "latitude": 19.0896, "longitude": 72.8656}
+      ],
+      "mumbai_hotels": [
+        {"hotel_id": "MH101", "name": "Backpacker Panda", "star_rating": 2.0, "base_rate_inr": 1000.00, "price_tier": "B", "amenities": "Dorm/Social", "rating": 4.0, "latitude": 19.0596, "longitude": 72.8295},
+        {"hotel_id": "MH102", "name": "Hotel Harbour View", "star_rating": 2.5, "base_rate_inr": 1800.00, "price_tier": "B", "amenities": "Basic AC", "rating": 3.8, "latitude": 18.9220, "longitude": 72.8332},
+        {"hotel_id": "MH103", "name": "FabHotel Apollo", "star_rating": 3.0, "base_rate_inr": 2200.00, "price_tier": "C", "amenities": "Modern Budget", "rating": 4.1, "latitude": 18.9485, "longitude": 72.8268},
+        {"hotel_id": "MH104", "name": "Hotel Residency Fort", "star_rating": 3.0, "base_rate_inr": 3500.00, "price_tier": "C", "amenities": "Central Location", "rating": 4.0, "latitude": 18.9304, "longitude": 72.8355},
+        {"hotel_id": "MH105", "name": "The Gordon House Hotel", "star_rating": 3.5, "base_rate_inr": 5500.00, "price_tier": "C", "amenities": "Boutique Style", "rating": 4.3, "latitude": 18.9220, "longitude": 72.8290},
+        {"hotel_id": "MH106", "name": "Hotel Marine Plaza", "star_rating": 4.0, "base_rate_inr": 7500.00, "price_tier": "P", "amenities": "Sea View", "rating": 4.4, "latitude": 18.9387, "longitude": 72.8238},
+        {"hotel_id": "MH107", "name": "The Taj Mahal Palace", "star_rating": 5.0, "base_rate_inr": 28000.00, "price_tier": "R", "amenities": "Iconic Luxury", "rating": 4.9, "latitude": 18.9220, "longitude": 72.8332},
+        {"hotel_id": "MH108", "name": "The Oberoi Mumbai", "star_rating": 5.0, "base_rate_inr": 25000.00, "price_tier": "R", "amenities": "Modern Luxury", "rating": 4.8, "latitude": 18.9220, "longitude": 72.8238},
+        {"hotel_id": "MH109", "name": "Four Seasons Mumbai", "star_rating": 5.0, "base_rate_inr": 32000.00, "price_tier": "R", "amenities": "Ultra Luxury", "rating": 4.9, "latitude": 19.0176, "longitude": 72.8431},
+        {"hotel_id": "MH110", "name": "Trident Nariman Point", "star_rating": 5.0, "base_rate_inr": 15000.00, "price_tier": "P", "amenities": "Business Luxury", "rating": 4.6, "latitude": 18.9220, "longitude": 72.8238}
+      ],
+      "mumbai_poi": [
+        {"poi_id": "MP201", "name": "Gateway of India", "type": "Monument", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 18.9220, "longitude": 72.8347},
+        {"poi_id": "MP202", "name": "Elephanta Caves", "type": "UNESCO Heritage", "time_hrs": 4.0, "entry_fee_inr_approx": 600, "fee_tier": "C", "latitude": 18.9633, "longitude": 72.9315},
+        {"poi_id": "MP203", "name": "Marine Drive Promenade", "type": "Scenic Walk", "time_hrs": 1.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 18.9387, "longitude": 72.8238},
+        {"poi_id": "MP204", "name": "Chhatrapati Shivaji Terminus", "type": "UNESCO Heritage", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 18.9401, "longitude": 72.8350},
+        {"poi_id": "MP205", "name": "Haji Ali Dargah", "type": "Religious Site", "time_hrs": 1.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 18.9826, "longitude": 72.8089},
+        {"poi_id": "MP206", "name": "Siddhivinayak Temple", "type": "Temple", "time_hrs": 1.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 19.0176, "longitude": 72.8303},
+        {"poi_id": "MP207", "name": "Sanjay Gandhi National Park", "type": "Nature/Wildlife", "time_hrs": 4.0, "entry_fee_inr_approx": 100, "fee_tier": "B", "latitude": 19.2147, "longitude": 72.9101},
+        {"poi_id": "MP208", "name": "Colaba Causeway Shopping", "type": "Market/Shopping", "time_hrs": 2.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 18.9067, "longitude": 72.8147},
+        {"poi_id": "MP209", "name": "Chhatrapati Shivaji Maharaj Museum", "type": "Museum", "time_hrs": 2.5, "entry_fee_inr_approx": 100, "fee_tier": "B", "latitude": 18.9269, "longitude": 72.8325},
+        {"poi_id": "MP210", "name": "Juhu Beach", "type": "Beach", "time_hrs": 1.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 19.0968, "longitude": 72.8269},
+        {"poi_id": "MP211", "name": "Bandra-Worli Sea Link Drive", "type": "Scenic Drive", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 19.0368, "longitude": 72.8189},
+        {"poi_id": "MP212", "name": "Kanheri Caves", "type": "Ancient Caves", "time_hrs": 3.0, "entry_fee_inr_approx": 150, "fee_tier": "B", "latitude": 19.2147, "longitude": 72.9066},
+        {"poi_id": "MP213", "name": "Film City Tour", "type": "Entertainment Tour", "time_hrs": 3.0, "entry_fee_inr_approx": 1500, "fee_tier": "P", "latitude": 19.1728, "longitude": 72.8826},
+        {"poi_id": "MP214", "name": "Hanging Gardens", "type": "Park", "time_hrs": 1.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 18.9550, "longitude": 72.8056},
+        {"poi_id": "MP215", "name": "Lonavala Day Trip", "type": "Day Trip/Hill Station", "time_hrs": 8.0, "entry_fee_inr_approx": 500, "fee_tier": "C", "latitude": 18.7537, "longitude": 73.4086}
+      ],
+      "mumbai_route_matrix": [
+        {"origin_id": "MH101", "destination_id": "MP201", "travel_mode": "Metro/Walk", "distance_km": 3.5, "time_min": 25, "cost_B": 80, "cost_C": 220, "cost_P": 500, "cost_R": 850},
+        {"origin_id": "MP201", "destination_id": "MP202", "travel_mode": "Ferry", "distance_km": 10.0, "time_min": 60, "cost_B": 200, "cost_C": 600, "cost_P": 1200, "cost_R": 2000},
+        {"origin_id": "MH107", "destination_id": "MP203", "travel_mode": "Walk", "distance_km": 0.5, "time_min": 7, "cost_B": 0, "cost_C": 0, "cost_P": 0, "cost_R": 0},
+        {"origin_id": "MP203", "destination_id": "MP205", "travel_mode": "Taxi", "distance_km": 5.0, "time_min": 20, "cost_B": 120, "cost_C": 350, "cost_P": 800, "cost_R": 1400},
+        {"origin_id": "MP210", "destination_id": "MH109", "travel_mode": "Cab", "distance_km": 8.0, "time_min": 30, "cost_B": 200, "cost_C": 600, "cost_P": 1400, "cost_R": 2400}
+      ]
+    },
+    {
+      "city_name": "Lucknow",
+      "trip_parameters": {
+        "duration_days_range": "1 to 7+",
+        "cost_tiers": ["B", "C", "P", "R"],
+        "tier_map": {"B": "Backpacker", "C": "Comfort", "P": "Premium", "R": "Regal"}
+      },
+      "daily_cost_guidelines_inr": {
+        "B": {"Hotel_Per_Night": "700-1400", "Transport_Per_Day": "200-400", "Food_Per_Day": "400-700"},
+        "C": {"Hotel_Per_Night": "2000-4000", "Transport_Per_Day": "800-1500", "Food_Per_Day": "1000-2000"},
+        "P": {"Hotel_Per_Night": "4500-8000", "Transport_Per_Day": "2000-3500", "Food_Per_Day": "2500-4500"},
+        "R": {"Hotel_Per_Night": "8000+", "Transport_Per_Day": "3500+", "Food_Per_Day": "5000+"}
+      },
+      "lucknow_food": [
+        {"food_id": "LF001", "name": "Tunday Kababi", "category": "Street Food/Iconic", "cuisine_type": "Awadhi", "price_for_two_inr": 400, "price_tier": "B", "rating": 4.3, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF002", "name": "Rahim's Kulcha Nihari", "category": "Street Food", "cuisine_type": "Mughlai", "price_for_two_inr": 300, "price_tier": "B", "rating": 4.2, "latitude": 26.8470, "longitude": 80.9470},
+        {"food_id": "LF003", "name": "Rattilal's Chaat", "category": "Chaat Shop", "cuisine_type": "Chaat", "price_for_two_inr": 200, "price_tier": "B", "rating": 4.4, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF004", "name": "Prakash Kulfi", "category": "Dessert Shop", "cuisine_type": "Desserts", "price_for_two_inr": 150, "price_tier": "B", "rating": 4.3, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF005", "name": "Idris Biryani", "category": "Restaurant", "cuisine_type": "Biryani", "price_for_two_inr": 600, "price_tier": "C", "rating": 4.2, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF006", "name": "Dastarkhwan", "category": "Restaurant", "cuisine_type": "Awadhi", "price_for_two_inr": 1200, "price_tier": "C", "rating": 4.4, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF007", "name": "Royal Cafe", "category": "Cafe/Bakery", "cuisine_type": "Bakery", "price_for_two_inr": 500, "price_tier": "C", "rating": 4.5, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF008", "name": "Falaknuma", "category": "Fine Dining", "cuisine_type": "Awadhi", "price_for_two_inr": 3500, "price_tier": "P", "rating": 4.6, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF009", "name": "Oudhyana (Taj Mahal)", "category": "Fine Dining", "cuisine_type": "Awadhi", "price_for_two_inr": 5000, "price_tier": "R", "rating": 4.8, "latitude": 26.8970, "longitude": 80.9470},
+        {"food_id": "LF010", "name": "Naushijaan", "category": "Restaurant", "cuisine_type": "Awadhi", "price_for_two_inr": 1400, "price_tier": "C", "rating": 4.3, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF011", "name": "Mubeen's", "category": "Restaurant", "cuisine_type": "Mughlai", "price_for_two_inr": 800, "price_tier": "C", "rating": 4.2, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF012", "name": "The Yellow Chilli", "category": "Restaurant", "cuisine_type": "North Indian", "price_for_two_inr": 1800, "price_tier": "P", "rating": 4.4, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF013", "name": "Atmosphere 6", "category": "Rooftop Lounge", "cuisine_type": "Multi-Cuisine", "price_for_two_inr": 2200, "price_tier": "P", "rating": 4.5, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF014", "name": "Alamgir Hotel", "category": "Restaurant", "cuisine_type": "Mughlai", "price_for_two_inr": 700, "price_tier": "C", "rating": 4.1, "latitude": 26.8467, "longitude": 80.9462},
+        {"food_id": "LF015", "name": "Oudhyana Poolside (Taj)", "category": "Fine Dining", "cuisine_type": "Continental", "price_for_two_inr": 4500, "price_tier": "R", "rating": 4.7, "latitude": 26.8970, "longitude": 80.9470}
+      ],
+      "lucknow_hotels": [
+        {"hotel_id": "LH101", "name": "Zostel Lucknow", "star_rating": 2.5, "base_rate_inr": 700.00, "price_tier": "B", "amenities": "Dorm/Social", "rating": 4.2, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH102", "name": "Hotel Deep Avadh", "star_rating": 2.0, "base_rate_inr": 1200.00, "price_tier": "B", "amenities": "Basic AC", "rating": 3.9, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH103", "name": "Flagship Hotel Nirala", "star_rating": 2.5, "base_rate_inr": 1400.00, "price_tier": "B", "amenities": "Budget Comfort", "rating": 4.0, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH104", "name": "Hotel Clarks Avadh", "star_rating": 4.0, "base_rate_inr": 3500.00, "price_tier": "C", "amenities": "Pool, Restaurant", "rating": 4.3, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH105", "name": "Lemon Tree Hotel", "star_rating": 3.5, "base_rate_inr": 3200.00, "price_tier": "C", "amenities": "Modern, Central", "rating": 4.2, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH106", "name": "The Piccadily", "star_rating": 4.0, "base_rate_inr": 4000.00, "price_tier": "C", "amenities": "Boutique Style", "rating": 4.4, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH107", "name": "Renaissance Lucknow", "star_rating": 5.0, "base_rate_inr": 7500.00, "price_tier": "P", "amenities": "Luxury Modern", "rating": 4.5, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH108", "name": "Taj Mahal Lucknow", "star_rating": 5.0, "base_rate_inr": 18000.00, "price_tier": "R", "amenities": "Heritage Luxury", "rating": 4.8, "latitude": 26.8970, "longitude": 80.9470},
+        {"hotel_id": "LH109", "name": "Hyatt Regency Lucknow", "star_rating": 5.0, "base_rate_inr": 16000.00, "price_tier": "R", "amenities": "Business Luxury", "rating": 4.7, "latitude": 26.8467, "longitude": 80.9462},
+        {"hotel_id": "LH110", "name": "Lebua Lucknow", "star_rating": 5.0, "base_rate_inr": 9500.00, "price_tier": "P", "amenities": "Luxury Boutique", "rating": 4.6, "latitude": 26.8467, "longitude": 80.9462}
+      ],
+      "lucknow_poi": [
+        {"poi_id": "LP201", "name": "Bara Imambara Complex", "type": "Historic Monument", "time_hrs": 2.5, "entry_fee_inr_approx": 50, "fee_tier": "B", "latitude": 26.8693, "longitude": 80.9126},
+        {"poi_id": "LP202", "name": "Rumi Darwaza", "type": "Monument", "time_hrs": 0.5, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.8681, "longitude": 80.9126},
+        {"poi_id": "LP203", "name": "Chota Imambara", "type": "Monument", "time_hrs": 1.5, "entry_fee_inr_approx": 50, "fee_tier": "B", "latitude": 26.8659, "longitude": 80.9106},
+        {"poi_id": "LP204", "name": "British Residency", "type": "Historic Site", "time_hrs": 2.0, "entry_fee_inr_approx": 25, "fee_tier": "B", "latitude": 26.8586, "longitude": 80.9363},
+        {"poi_id": "LP205", "name": "Lucknow Zoo", "type": "Zoo", "time_hrs": 3.0, "entry_fee_inr_approx": 50, "fee_tier": "B", "latitude": 26.8992, "longitude": 80.9470},
+        {"poi_id": "LP206", "name": "Hazratganj Market", "type": "Shopping/Market", "time_hrs": 2.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.8467, "longitude": 80.9462},
+        {"poi_id": "LP207", "name": "Ambedkar Memorial Park", "type": "Park/Monument", "time_hrs": 1.5, "entry_fee_inr_approx": 10, "fee_tier": "B", "latitude": 26.8800, "longitude": 80.9800},
+        {"poi_id": "LP208", "name": "Lucknow Museum", "type": "Museum", "time_hrs": 2.0, "entry_fee_inr_approx": 20, "fee_tier": "B", "latitude": 26.8600, "longitude": 80.9100},
+        {"poi_id": "LP209", "name": "Clock Tower (Ghanta Ghar)", "type": "Landmark", "time_hrs": 0.25, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.8467, "longitude": 80.9462},
+        {"poi_id": "LP210", "name": "Dilkusha Kothi", "type": "Ruins/Historic", "time_hrs": 1.5, "entry_fee_inr_approx": 15, "fee_tier": "B", "latitude": 26.8100, "longitude": 80.9700},
+        {"poi_id": "LP211", "name": "La Martiniere College", "type": "Architecture/Historic", "time_hrs": 1.0, "entry_fee_inr_approx": 0, "fee_tier": "B", "latitude": 26.8180, "longitude": 80.9180},
+        {"poi_id": "LP212", "name": "Janeshwar Mishra Park", "type": "Park/Recreation", "time_hrs": 2.0, "entry_fee_inr_approx": 20, "fee_tier": "B", "latitude": 26.8892, "longitude": 81.0088},
+        {"poi_id": "LP213", "name": "Constantia House", "type": "Historic Building", "time_hrs": 1.0, "entry_fee_inr_approx": 10, "fee_tier": "B", "latitude": 26.8180, "longitude": 80.9180},
+        {"poi_id": "LP214", "name": "Nawab Wajid Ali Shah Zoo", "type": "Zoo/Recreation", "time_hrs": 3.0, "entry_fee_inr_approx": 60, "fee_tier": "B", "latitude": 26.8992, "longitude": 80.9470},
+        {"poi_id": "LP215", "name": "Ayodhya Day Trip", "type": "Day Trip/Religious", "time_hrs": 8.0, "entry_fee_inr_approx": 100, "fee_tier": "C", "latitude": 26.7922, "longitude": 82.1998}
+      ],
+      "lucknow_route_matrix": [
+        {"origin_id": "LH101", "destination_id": "LP201", "travel_mode": "Auto/Metro", "distance_km": 2.0, "time_min": 15, "cost_B": 40, "cost_C": 150, "cost_P": 350, "cost_R": 600},
+        {"origin_id": "LP201", "destination_id": "LP202", "travel_mode": "Walk", "distance_km": 0.3, "time_min": 5, "cost_B": 0, "cost_C": 0, "cost_P": 0, "cost_R": 0},
+        {"origin_id": "LP202", "destination_id": "LP203", "travel_mode": "Walk", "distance_km": 0.5, "time_min": 7, "cost_B": 0, "cost_C": 0, "cost_P": 0, "cost_R": 0},
+        {"origin_id": "LH108", "destination_id": "LP204", "travel_mode": "Private Car", "distance_km": 5.0, "time_min": 18, "cost_B": 100, "cost_C": 400, "cost_P": 900, "cost_R": 1600},
+        {"origin_id": "LP206", "destination_id": "LH104", "travel_mode": "Auto", "distance_km": 1.5, "time_min": 10, "cost_B": 50, "cost_C": 180, "cost_P": 400, "cost_R": 700}
+      ]
+    }
+  ]
+}
+

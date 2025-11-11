@@ -1,0 +1,28 @@
+Trip Summary for Mumbai - 5 days
+Hotel: Hotel Marine Plaza - Nights: 4
+Hotel cost: ₹30000.00
+Estimated total spent: ₹32165.07
+Remaining: ₹2834.93
+
+Day 1 (Time planned: 6.82 hrs) (Spent: ₹534.77)
+  Visit Marine Drive Promenade - visit 1.0h | entry ₹0
+  Visit Chhatrapati Shivaji Terminus - visit 0.5h | entry ₹0
+  Visit Chhatrapati Shivaji Maharaj Museum - visit 2.5h | entry ₹100
+  Visit Gateway of India - visit 0.5h | entry ₹0
+  Visit Colaba Causeway Shopping - visit 2.0h | entry ₹0
+  Transit MP208 -> MH106 | travel cost ₹165.8130388914024
+
+Day 2 (Time planned: 2.86 hrs) (Spent: ₹488.31)
+  Visit Hanging Gardens - visit 1.0h | entry ₹0
+  Visit Haji Ali Dargah - visit 1.5h | entry ₹0
+  Transit MP205 -> MH106 | travel cost ₹230.70491127410259
+
+Day 3 (Time planned: 2.44 hrs) (Spent: ₹1141.99)
+  Visit Siddhivinayak Temple - visit 1.0h | entry ₹0
+  Eat at Swati Snacks - cost approx ₹350.0
+  Transit MP206 -> MH106 | travel cost ₹395.9938145178904
+
+Day 4 (Time planned: 0.00 hrs) (Spent: ₹0.00)
+
+Day 5 (Time planned: 0.00 hrs) (Spent: ₹0.00)
+
